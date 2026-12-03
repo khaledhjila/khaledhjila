@@ -33,6 +33,8 @@
 
 🚀 **[fleetman-devops-platform](https://github.com/khaledhjila/fleetman-devops-platform)** — Microservices on Kubernetes with full DevOps integration (Jenkins, SonarQube, Docker, Prometheus, Grafana).
 
+🔒 **[SecureCloud](https://securecloud-bhi6.onrender.com/)** — Flask secure file-management app: authentication, file upload with validation, SQLite. **Live demo.**
+
 🔧 **[kubernetes-tp-cicd](https://github.com/khaledhjila/kubernetes-tp-cicd)** — Docker + Kubernetes CI/CD pipeline.
 
 🏠 **[service-a-domicile](https://github.com/khaledhjila/service-a-domicile)** — Home-services web platform (Laravel, AWS).
